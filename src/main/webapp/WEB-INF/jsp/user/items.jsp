@@ -20,7 +20,7 @@
                 <h3>${item.title}</h3>
                 <p class="author">${item.author}</p>
                 <p class="genre">${item.genre}</p>
-                <p class="price"><fmt:formatNumber value="${item.price}" type="currency" currencySymbol="₽"/></p>
+                <p class="price"><fmt:formatNumber value="${item.price}" type="currency" currencySymbol="$"/></p>
                 <p class="stock">В наличии: ${item.quantity} шт.</p>
                 <a href="${pageContext.request.contextPath}/controller?command=SHOW_ITEM_DETAIL&itemId=${item.id}"
                    class="btn btn-sm">Подробнее</a>

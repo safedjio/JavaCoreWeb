@@ -16,7 +16,7 @@
         <p><strong>Автор:</strong> ${item.author}</p>
         <p><strong>Жанр:</strong> ${item.genre}</p>
         <p><strong>Описание:</strong> ${item.description}</p>
-        <p><strong>Цена:</strong> <fmt:formatNumber value="${item.price}" type="currency" currencySymbol="₽"/></p>
+        <p><strong>Цена:</strong> <fmt:formatNumber value="${item.price}" type="currency" currencySymbol="$"/></p>
         <p><strong>В наличии:</strong> ${item.quantity} шт.</p>
 
         <c:if test="${not empty errorMessage}"><div class="error">${errorMessage}</div></c:if>

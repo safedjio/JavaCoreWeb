@@ -26,7 +26,7 @@
                         <td>${order.item.title}</td>
                         <td>${order.item.author}</td>
                         <td>${order.quantity}</td>
-                        <td><fmt:formatNumber value="${order.item.price}" type="currency" currencySymbol="₽"/></td>
+                        <td><fmt:formatNumber value="${order.item.price}" type="currency" currencySymbol="$"/></td>
                         <td><span class="status status-${order.status.name().toLowerCase()}">${order.status}</span></td>
                         <td>
                             <c:if test="${order.status eq 'PENDING'}">
